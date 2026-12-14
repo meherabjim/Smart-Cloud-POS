@@ -7,6 +7,10 @@ A cloud-based, multi-store Point of Sale and retail management system. It covers
 
 > The free backend plan sleeps when idle, so the first request after a pause can take 30–60 seconds.
 
+## Screenshot
+
+![Smart Cloud POS login page](docs/screenshots/smart-cloud-pos-login.png)
+
 ## Features
 
 **Retail**
