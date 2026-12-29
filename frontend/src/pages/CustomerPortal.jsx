@@ -218,7 +218,7 @@ function CustomerPortal({ onBack }) {
               ← Staff login
             </button>
 
-            <div className="customer-brand-badge">Cloud POS Loyalty</div>
+            <div className="customer-brand-badge">MeherabPOS Loyalty</div>
 
             <h1>Earn points every time you shop</h1>
 
@@ -408,7 +408,7 @@ function CustomerPortal({ onBack }) {
     <div className="customer-portal">
       <header className="customer-portal-header">
         <div>
-          <span className="customer-brand-badge">Cloud POS Loyalty</span>
+          <span className="customer-brand-badge">MeherabPOS Loyalty</span>
 
           <h1>Welcome, {customer.name}</h1>
 

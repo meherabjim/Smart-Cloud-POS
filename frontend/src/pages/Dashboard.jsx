@@ -491,7 +491,7 @@ function Dashboard() {
             </p>
 
             <h1 className="dashboard-title">
-              Cloud POS Dashboard
+              MeherabPOS Dashboard
             </h1>
 
             <p className="dashboard-subtitle">

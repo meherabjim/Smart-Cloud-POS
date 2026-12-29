@@ -100,7 +100,7 @@ const blockViewerWrites = (req, res, next) => {
 // ========================================
 
 app.get("/", (req, res) => {
-  res.send("Cloud POS Backend Running...");
+  res.send("MeherabPOS Backend Running...");
 });
 
 // ========================================

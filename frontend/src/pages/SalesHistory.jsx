@@ -183,7 +183,7 @@ function SalesHistory() {
         <div className="sales-history-overlay">
           <div className="sales-history-modal">
             <div className="invoice-brand">
-              <h2>☁ Cloud POS</h2>
+              <h2>☁ MeherabPOS</h2>
               <p>Smart POS & Inventory System</p>
             </div>
 

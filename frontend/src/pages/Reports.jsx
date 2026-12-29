@@ -290,7 +290,7 @@ function Reports() {
           ) : monthly ? (
             <div className="monthly-print-area">
               <div className="monthly-print-header">
-                <h2>☁ Cloud POS</h2>
+                <h2>☁ MeherabPOS</h2>
                 <p>Monthly Income &amp; Expense Statement</p>
                 <p className="monthly-print-period">
                   {MONTH_NAMES[monthly.month - 1]} {monthly.year} — Store #{activeStoreId}

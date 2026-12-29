@@ -649,7 +649,7 @@ function App() {
         <div className="login-card">
           <section className="login-hero">
             <div className="hero-badge">
-              <Icon name="cloud" size={16} strokeWidth={2.2} /> Cloud POS
+              <Icon name="cloud" size={16} strokeWidth={2.2} /> MeherabPOS
             </div>
             <h1>Retail management that feels fast, clean and reliable</h1>
             <p>
@@ -767,7 +767,7 @@ function App() {
                   fontSize: "14px",
                 }}
               >
-                Cloud POS features and FAQ
+                MeherabPOS features and FAQ
               </a>
             </form>
           </section>
@@ -820,7 +820,7 @@ function App() {
               <Icon name="cloud" size={24} strokeWidth={2.2} />
             </div>
             <div>
-              <h2>Cloud POS</h2>
+              <h2>MeherabPOS</h2>
               <p>Retail Control Panel</p>
             </div>
           </div>

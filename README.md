@@ -1,4 +1,4 @@
-# Smart Cloud POS
+# MeherabPOS
 
 A cloud-based, multi-store Point of Sale and retail management system. It covers sales, inventory, staff attendance with face recognition, salary, expenses, supplier dues and an AI business assistant. Every part runs on managed cloud services.
 
@@ -9,7 +9,7 @@ A cloud-based, multi-store Point of Sale and retail management system. It covers
 
 ## Screenshot
 
-![Smart Cloud POS login page](docs/screenshots/smart-cloud-pos-login.png)
+![MeherabPOS login page](docs/screenshots/smart-cloud-pos-login.png)
 
 ## Features
 

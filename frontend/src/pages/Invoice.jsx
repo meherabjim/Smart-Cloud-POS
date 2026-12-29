@@ -41,7 +41,7 @@ function Invoice({ saleId, onClose }) {
         <div className="invoice-top">
           <div>
             <p className="invoice-eyebrow">Sales receipt</p>
-            <h1 className="invoice-brand">Cloud POS</h1>
+            <h1 className="invoice-brand">MeherabPOS</h1>
             <p className="invoice-tagline">Fast, clean, and reliable billing</p>
           </div>
 
