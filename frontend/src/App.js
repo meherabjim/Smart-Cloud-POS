@@ -756,6 +756,19 @@ function App() {
                 <Icon name="customers" size={18} />
                 <span>Customer Loyalty Login / Register</span>
               </button>
+
+              <a
+                href="/features.html"
+                style={{
+                  display: "block",
+                  marginTop: "14px",
+                  textAlign: "center",
+                  color: "#4338ca",
+                  fontSize: "14px",
+                }}
+              >
+                Cloud POS features and FAQ
+              </a>
             </form>
           </section>
         </div>
